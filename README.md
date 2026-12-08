@@ -1,5 +1,5 @@
 # PS DOWAULT
-![PS DOWAULT Preview](./IMG_20261208_221828_046.jpg)
+![PS DOWAULT Preview](./screenshot.png)
 **Version:** 0.0.5  
 **Created by:** MR-SZI
 
