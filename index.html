@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b111b">
+  <title>PS DOWAULT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-label="DW logo"><span>D</span><span>W</span></div>
+        <div class="brand-copy"><strong>PS DOWAULT</strong><small>WEB BROWSER</small></div>
+      </div>
+      <button class="nav-item active" data-view="browser"><span class="nav-icon">⌕</span> Browser</button>
+      <button class="nav-item" data-view="downloads"><span class="nav-icon">↓</span> Downloads</button>
+      <button class="nav-item" data-view="files"><span class="nav-icon">▤</span> Files</button>
+      <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span> Settings</button>
+      <div class="sidebar-bottom">
+        <div class="connection"><i id="connectionDot"></i><span id="connectionLabel">Direct connection</span></div>
+        <div class="version">VERSION <b>0.0.5</b></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <div class="tab-strip" id="tabStrip">
+          <button class="tab active" data-tab="1">New tab <span>×</span></button>
+          <button class="add-tab" id="addTab" aria-label="Add tab">+</button>
+        </div>
+        <div class="top-actions"><button title="History">◷</button><button title="Menu">•••</button></div>
+      </header>
+
+      <section class="toolbar">
+        <button id="backBtn" title="Back">←</button>
+        <button id="forwardBtn" title="Forward">→</button>
+        <button id="reloadBtn" title="Reload">↻</button>
+        <form id="addressForm" class="address-form">
+          <span class="secure-icon">⌕</span>
+          <input id="addressInput" autocomplete="off" spellcheck="false" placeholder="Search or enter a website address">
+          <button type="submit" class="go-button">GO</button>
+        </form>
+      </section>
+
+      <section class="content">
+        <section class="view active" id="browserView">
+          <div class="welcome">
+            <div class="hero-logo"><span>D</span><span>W</span></div>
+            <p class="eyebrow">A CLEANER WAY TO EXPLORE</p>
+            <h1>Browse without<br><em>the noise.</em></h1>
+            <p class="subtext">A minimal browser experience, built around speed and control.</p>
+            <form id="heroSearch" class="hero-search">
+              <span>⌕</span><input id="heroInput" placeholder="Search the web or enter a URL"><button>→</button>
+            </form>
+            <div class="quick-links">
+              <button data-url="https://www.google.com"><b>G</b><span>Google</span></button>
+              <button data-url="https://www.youtube.com"><b>▶</b><span>YouTube</span></button>
+              <button data-url="https://github.com"><b>⌘</b><span>GitHub</span></button>
+              <button data-url="https://www.wikipedia.org"><b>W</b><span>Wikipedia</span></button>
+            </div>
+          </div>
+          <footer class="creator-footer">
+            <button id="creatorLink">CREATED BY <strong>MR-SZI</strong><span>↗</span></button>
+          </footer>
+        </section>
+
+        <section class="view secondary-view" id="projectsView">
+          <button class="back-link" data-view="browser">← Back to browser</button>
+          <p class="eyebrow">CREATOR SPACE</p>
+          <h1>Projects<span class="blue-dot">.</span></h1>
+          <p class="subtext">Projects and experiments by MR-SZI.</p>
+          <div class="project-card featured">
+            <div class="project-symbol">DW</div>
+            <div><small>IN DEVELOPMENT · 0.0.5</small><h2>PS DOWAULT</h2><p>A minimal browser concept for PlayStation 5.</p></div>
+            <span class="project-status">CURRENT</span>
+          </div>
+          <div class="empty-project">More projects will appear here.</div>
+          <footer class="creator-footer"><span>CREATED BY <strong>MR-SZI</strong></span></footer>
+        </section>
+
+        <section class="view panel-view" id="downloadsView">
+          <p class="eyebrow">LIBRARY</p><h1>Downloads<span class="blue-dot">.</span></h1>
+          <div class="empty-state"><div class="empty-icon">↓</div><h2>No downloads yet</h2><p>Your downloaded files will appear here.</p></div>
+        </section>
+
+        <section class="view panel-view" id="filesView">
+          <p class="eyebrow">LOCAL STORAGE</p><h1>Files<span class="blue-dot">.</span></h1>
+          <div class="empty-state"><div class="empty-icon">▤</div><h2>File manager preview</h2><p>Native storage and USB access are not connected in this prototype.</p></div>
+        </section>
+
+        <section class="view panel-view settings-view" id="settingsView">
+          <p class="eyebrow">PREFERENCES</p><h1>Settings<span class="blue-dot">.</span></h1>
+          <div class="settings-card">
+            <div class="setting-heading"><div><h2>Network Proxy</h2><p>Route browser traffic through a proxy server.</p></div><span class="pill" id="proxyStatus">DISCONNECTED</span></div>
+            <label>Proxy type<select id="proxyType"><option value="http">HTTP / HTTPS</option><option value="socks5">SOCKS5</option></select></label>
+            <label>Server address<input id="proxyHost" placeholder="proxy.example.com"></label>
+            <div class="two-col">
+              <label>Port<input id="proxyPort" inputmode="numeric" placeholder="8080"></label>
+              <label>Username <small>(optional)</small><input id="proxyUser" placeholder="Username"></label>
+            </div>
+            <label>Password <small>(optional)</small><input id="proxyPass" type="password" placeholder="Password"></label>
+            <div class="proxy-actions"><button class="button secondary" id="saveProxy">Save settings</button><button class="button primary" id="proxyToggle">Connect</button></div>
+            <p class="note" id="proxyNote">Prototype only: these settings are saved locally in this browser preview. They do not yet route traffic through a proxy.</p>
+          </div>
+          <div class="settings-card about-card"><div><h2>About PS DOWAULT</h2><p>Version 0.0.5 · Interface prototype</p></div><div class="about-mark">DW</div></div>
+          <footer class="creator-footer"><button id="creatorLinkSettings">CREATED BY <strong>MR-SZI</strong><span>↗</span></button></footer>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
