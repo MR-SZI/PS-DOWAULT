@@ -28,3 +28,27 @@ Open `index.html` in a modern browser.
 
 ## Upload to GitHub
 Upload the contents of this folder to the `PS-DOWAULT` repository. Do not upload only the ZIP if you want GitHub to display the source files directly.
+## Roadmap
+
+### ✅ Done (v0.0.5)
+- [x] Minimal dark UI with electric-blue accent
+- [x] Browser home screen and search field
+- [x] Quick links and basic navigation preview
+- [x] Proxy settings UI (simulated, saved locally)
+- [x] Projects view and version label
+
+### 🚧 In Progress
+- [ ] Navigation history
+- [ ] Fullscreen mode
+- [ ] PS5 controller UI simulation
+
+### 📋 Planned
+- [ ] Real proxy routing (network layer)
+- [ ] Download manager (requires native access)
+- [ ] Video playback support
+- [ ] File manager with USB/storage access
+
+### ⚠️ Not Implemented Yet
+- [ ] Native browser engine (full page rendering)
+- [ ] Installable PS5 package (FFPKG/PKG)
+- [ ] PS5 controller integration
